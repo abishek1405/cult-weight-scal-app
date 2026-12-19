@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      INTERNET lives only in the debug variant, for the Metro bundler.
+      The release APK ships with no network permission at all, which is what
+      lets the app honestly claim your measurements cannot leave the device.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:usesCleartextTraffic="true"
+        tools:targetApi="28"
+        tools:ignore="GoogleAppIndexingWarning"
+        xmlns:tools="http://schemas.android.com/tools" />
+</manifest>

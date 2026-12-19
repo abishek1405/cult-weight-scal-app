@@ -1,0 +1,6 @@
+
+# SmartScale: release signing material must never be committed
+keystore.properties
+app/*.keystore
+!app/debug.keystore
+app/*.jks

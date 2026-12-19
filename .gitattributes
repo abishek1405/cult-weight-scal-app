@@ -1,0 +1,10 @@
+# Normalise to LF in the repository so the Gradle wrapper script stays
+# executable on Linux and macOS; Windows checkouts still get CRLF.
+* text=auto eol=lf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+gradlew text eol=lf
+
+*.jar      binary
+*.png      binary
+*.keystore binary

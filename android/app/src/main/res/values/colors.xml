@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adaptive-icon plate: the same charcoal the app uses as its background. -->
+    <color name="ic_launcher_background">#0B1512</color>
+    <color name="smartscale_bg">#070B0A</color>
+    <color name="smartscale_accent">#3DDC97</color>
+</resources>
